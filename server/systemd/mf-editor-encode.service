@@ -1,0 +1,12 @@
+[Unit]
+Description=MustFilm: сжатие роликов, загруженных через редактор портфолио
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+ExecStart=/usr/bin/php /var/www/mustfilm/private/editor/worker.php
+Nice=19
+IOSchedulingClass=idle
+CPUQuota=170%
+MemoryMax=1500M
+TimeoutStartSec=infinity

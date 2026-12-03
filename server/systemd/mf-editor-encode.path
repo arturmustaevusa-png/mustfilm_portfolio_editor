@@ -1,0 +1,6 @@
+[Unit]
+Description=MustFilm: очередь роликов редактора портфолио
+[Path]
+DirectoryNotEmpty=/var/www/mustfilm/private/editor/queue
+[Install]
+WantedBy=multi-user.target
